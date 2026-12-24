@@ -65,7 +65,8 @@ def convert(md):
             while i < len(lines) and lines[i].startswith(">"):
                 buf.append(lines[i].lstrip("> ").rstrip())
                 i += 1
-            out.append(f"<blockquote><p>{inline(' '.join(buf))}</p></blockquote>")
+            paras = [p for p in " ".join(x if x else "\n" for x in buf).split("\n") if p.strip()]
+            out.append("<blockquote>" + "".join(f"<p>{inline(p.strip())}</p>" for p in paras) + "</blockquote>")
             continue
         if re.match(r"^\s*- ", line):
             depth = 0

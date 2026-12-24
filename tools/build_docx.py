@@ -114,7 +114,9 @@ def parse(md, doc):
             while i < len(lines) and lines[i].startswith(">"):
                 buf.append(lines[i].lstrip("> ").rstrip())
                 i += 1
-            doc.para(" ".join(buf), style="Quote")
+            paras = [p for p in " ".join(x if x else "\n" for x in buf).split("\n") if p.strip()]
+            for p in paras:
+                doc.para(p.strip(), style="Quote")
             continue
         if re.match(r"^\s*- ", line):
             while i < len(lines) and re.match(r"^\s*- ", lines[i]):
