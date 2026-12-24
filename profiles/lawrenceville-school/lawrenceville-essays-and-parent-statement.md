@@ -2,11 +2,11 @@
 
 ## Before you start
 
-This document gives model essays for the applicant and a model Parent/Guardian Personal Statement for her parents, written for an international girl applying to enter in fall 2027. Read these four points first.
+This document gives model essays for the applicant and model answers to the three Parent/Guardian Personal Statement questions, written for an international girl applying to enter in fall 2027. Read these four points first.
 
-- **Only one prompt is confirmed.** Lawrenceville shows its essay prompts only inside the Gateway to Prep Schools application, in the Part 2 school supplement ([LawrencevillePrep](https://lawrencevilleprep.com/); [EduAvenues timeline](https://www.eduavenues.com/blog/boarding-school-application-timeline)). One consultant's copy of the application shows a prompt asking for three words that best describe you and how they represent you ([J&B Education](https://jandbeducation.com/wp-content/uploads/2026/03/The-Lawrenceville-School-JB-education-Homepage.pdf)). The other prompts below are common boarding-school question types, not confirmed Lawrenceville wording. When you open Part 2, replace them with the real prompts and word limits.
+- **Only one student prompt is confirmed.** Lawrenceville shows its essay prompts only inside the Gateway to Prep Schools application, in the Part 2 school supplement ([LawrencevillePrep](https://lawrencevilleprep.com/); [EduAvenues timeline](https://www.eduavenues.com/blog/boarding-school-application-timeline)). One consultant's copy of the application shows a prompt asking for three words that best describe you and how they represent you ([J&B Education](https://jandbeducation.com/wp-content/uploads/2026/03/The-Lawrenceville-School-JB-education-Homepage.pdf)). The other prompts below are common boarding-school question types, not confirmed Lawrenceville wording. When you open Part 2, replace them with the real prompts and word limits.
 - **The student's essays must be her own.** Admissions readers read thousands of essays by 13- and 14-year-olds, and they can tell when an adult wrote one. An essay that sounds older than her interview, her English test, or her school writing will hurt her, and submitting someone else's writing as her own is dishonest. Use the student models to see structure, length, and level of detail, then have her write her own version from her own memories. The stories in the models are invented.
-- **The parent statement is yours to write.** Parents may write it in their own words, and the model below can be adapted closely. Replace every [bracket] and every invented story with real ones.
+- **The parent statement is yours to write.** The three parent questions below are the real 2026-27 prompts, each limited to 1,000 characters. Parents may adapt the model answers closely. Replace every [bracket] and every invented story with real ones.
 - **Match the voice to the person.** If her English is still developing, simple, clear sentences are better than impressive vocabulary. Lawrenceville says there are no right or wrong answers ([EduAvenues summary](https://lawrenceville.eduavenues.com/)).
 
 ## What Lawrenceville readers look for
@@ -133,66 +133,59 @@ Some schools add short questions of 50-150 words. If Lawrenceville's Part 2 incl
 
 ## Parent/Guardian Personal Statement
 
-Lawrenceville asks for a Parent/Guardian Personal Statement to learn about the child through a parent's eyes ([EduAvenues summary](https://lawrenceville.eduavenues.com/)). I could not confirm the exact questions or length. Parent statements at boarding schools usually ask about some of these:
-
-- How would you describe your child, and what are her strengths?
-- What are her challenges or areas of growth?
-- Why are you considering Lawrenceville and boarding school for her?
-- How does she relate to others, and how does she handle setbacks?
-- Is there anything else we should know?
-
-If the form has separate questions, divide the model below into those parts. If it asks for one statement, use the full version. Aim for 500-700 words unless a limit is given.
+The 2026-27 Lawrenceville application asks parents three questions, each with a limit of 1,000 characters. The form counts characters, not words, and spaces count. 1,000 characters is about 150-180 words, so each answer has room for one main idea and one story.
 
 **Principles for parents:**
 
-- **Show, do not praise.** One story about how she acts is worth more than ten adjectives. Readers discount parental praise; they believe specific stories.
-- **Be honest about one real challenge.** A statement with no weaknesses is not believable. Name it, and explain what she is doing about it.
-- **Connect to Lawrenceville briefly.** One or two sentences linking her to House life and Harkness is enough.
-- **Write in your own voice.** If English is not your first language, write simply. It is fine to draft in your language and translate, but the statement should sound like you, not like a consultant.
-- **Do not repeat the transcript.** Readers already see her grades and scores. Tell them what grades cannot show.
-- **Disclose what the school needs to know.** If she has a learning difference, a health condition, or a past difficulty that affects school, a short, factual mention lets the school plan support. If unsure, ask the admissions office what they need.
+- **One story per answer.** At this length, a single specific example beats a list of qualities. Readers discount parental praise and believe concrete stories.
+- **Use a different story in each answer.** The three questions cover different ground: who she is, how to support her, and how your family handles difficulty. Repeating a story wastes space.
+- **Be honest about one real challenge.** It makes the rest believable, and question 2 directly invites it.
+- **Write in your own voice.** If English is not your first language, write simply. Drafting in your language and translating is fine.
+- **Agree with her essays and interview.** Readers compare them. If her essay calls her "stubborn," your answers should not describe a different person.
+- **Leave a margin.** Replacing the [brackets] with real details changes the length. Paste each final answer into the form to check the count, and keep it under about 980 characters to be safe.
 
-**Model parent statement (illustrative; every detail is a placeholder or invented)**
+### Question 1: Your child and why she and Lawrenceville are a strong match
 
-> **About our daughter**
->
-> Our daughter [Name] is fourteen and the middle of three children. If you visit our home on a Sunday, you will probably find her in the kitchen organizing her younger cousins into a card game, or in the hallway practicing volleyball digs against the wall until someone asks her to stop. She is energetic, a little loud, and very loyal. Her teachers often tell us that she is the student who notices when a classmate is left out.
->
-> **Her strengths**
->
-> Her greatest strength is persistence. Last year, her volleyball coach told her honestly that she was too small to play much. Instead of quitting, she asked which position the team needed most, learned to play libero, and practiced after school for months. By the spring tournament she was starting. We were proud of the result, but more proud that she asked for honest feedback and used it.
->
-> She is also generous with her time. When her younger brother struggled with reading, she read with him for twenty minutes every evening for a whole term without being asked. She does not talk about these things; we usually learn about them from someone else.
->
-> **Her challenges**
->
-> Her main challenge is speaking up in English in large groups. Her written English is strong, and she reads English novels for pleasure, but in class discussions she often waits too long because she is afraid of making a mistake. This year she set herself a goal of asking at least one question in every English class, and her teacher tells us it is working. We know Harkness will be difficult for her at first, and that is one of the reasons we believe it is right for her.
->
-> She can also be stubborn. When she believes she is right, she argues longer than she should. We have seen her improve, especially when an adult she trusts asks her to explain the other person's view first.
->
-> **Why Lawrenceville, and why boarding school**
->
-> In our [city/country], schools are excellent at teaching information but give students few chances to discuss ideas or lead. [Name] needs both. When we learned how Lawrenceville teaches every class around a table, and how each student belongs to a small House with its own adults, it seemed to match what she needs: a challenge to speak, and a close community where she will be known. She is especially excited about [the Second Form Shakespeare production / girls' volleyball / the music ensembles / the Big Red Farm].
->
-> The decision to apply was made together. She has never lived away from home, and she has told us honestly that she is nervous. We are nervous too. But she has [spent two weeks at a summer camp abroad / stayed with relatives in another city], and she adapted well after a few difficult days. We plan to call her every [weekend], to give her room to solve small problems herself, and to trust her Head of House and advisor to tell us when we are needed.
->
-> **What we hope for**
->
-> We do not expect her to be perfect. We hope that in four years she will speak her mind as easily as she listens, have friends from many countries, and know how to ask for help. If she becomes the kind of person who makes her House a little warmer for the next new student, we will consider her time at Lawrenceville a success.
->
-> [Anything the school should know: a learning difference, a health need, or a family circumstance, stated briefly and factually. If nothing applies, omit this paragraph.]
+**Prompt:** Tell us about your child and why you believe Lawrenceville and your child are a strong match for each other. How does your child align with what Lawrenceville offers, and how might the school support your child's growth while benefiting from their presence in the community?
 
-*About 640 words without the bracketed final paragraph.*
+**What the question is really asking:** It has three parts: who she is, how the school will help her grow, and what she will give back. Answer all three. Parents often skip the last part, and it is what helps the school picture her in a House.
 
-**Short version (about 250 words), if the form has a tight limit:**
+**Model answer (illustrative; replace details; 949 characters):**
 
-> [Name] is energetic, loyal, and persistent. When her volleyball coach told her she was too small to play much, she learned the libero position, practiced after school for months, and was starting by spring. She asked for honest feedback and used it; that is typical of her. She also reads with her younger brother every evening, without being asked.
->
-> Her challenge is speaking up in English in large groups. Her writing is strong, but she hesitates in discussion. This year she set a goal of asking one question in every English class, and it is helping. We know Harkness will stretch her, which is part of why we chose Lawrenceville.
->
-> Our schools teach information well but give few chances to discuss ideas. Lawrenceville's Harkness classes and small Houses offer what she needs: a reason to speak and a community where adults will know her. She is excited about [a specific program].
->
-> She has never lived away from home and is nervous, as are we. We will stay in close contact, give her room to solve small problems, and trust her House and advisor. We hope she leaves Lawrenceville confident, curious, and kind, and that she makes her House warmer for the next new student.
+> [Name] is persistent, warm, and a little loud. When her volleyball coach said she was too small to play much, she asked which position the team needed, learned libero, and practiced after school until she started by spring. At home she reads with her younger brother every night without being asked. Lawrenceville fits her because it asks for two things she needs: a voice and a community. Her written English is strong, but she hesitates to speak in big groups. Harkness will give her daily practice, with teachers who expect every student to join in. A small House with its own adults will give her people who know her well. In return, she will bring energy to her House, notice the classmate who is left out, and give her full effort to [girls' volleyball / the Second Form Shakespeare / the choir]. We hope Lawrenceville helps her become someone who speaks up as easily as she listens, and that her House is a little warmer because she is in it.
+
+### Question 2: The most important thing her Head of House and advisor should know
+
+**Prompt:** You are meeting your child's Head of House and advisor on move-in day. What is the most important thing that they should know about your child?
+
+**What the question is really asking:** This is a practical question from the adults who will care for her. They want to know how to read her and how to help, not more praise. Pick one thing, such as how she shows stress, how she best takes feedback, or what she needs to settle in, and say how they can tell and what works.
+
+**Model answer (illustrative; replace details; 823 characters):**
+
+> When [Name] is struggling, she gets quieter, not louder. Normally she is the noisiest person in the room, so if she goes quiet at dinner or stops joking, something is wrong, even if she says she is fine. She will not always ask for help first, especially in English and especially in her first months away from home. What works best is a direct, private question from an adult she trusts: "How are you really doing?" Once she talks, she recovers quickly and usually makes a plan on her own. She also takes honest feedback well when it is specific. When her English teacher marked every place she had avoided a harder word, she rewrote the essay twice without being asked. Please contact us early if you notice a change. We would rather hear about a small worry than miss a big one, and we will always support your guidance.
+
+**Other good choices for this answer:** she takes time to trust adults but is loyal once she does; she gets homesick around holidays from your culture; she over-commits and needs help saying no; she has a health or learning need, stated factually with what helps.
+
+### Question 3: How your family has handled adversity
+
+**Prompt:** The pace of life at Lawrenceville may likely be different from what your child is used to at home. Give us an example of how your family has handled adversity in the past.
+
+**What the question is really asking:** The school wants to know whether she and your family can handle a hard term, such as a bad grade, homesickness, or an overloaded schedule. Choose a real, moderate difficulty the family worked through together. Describe what each person did, including her, and end with what she learned that will help at Lawrenceville.
+
+**Choosing the example:** Good examples include a move to a new city or country, a family illness, a job loss, a demanding school year, or a sports injury. Avoid anything she would not want discussed, anything still unresolved and painful, or a story where she plays no part. Do not exaggerate: the school may ask about it, and readers can tell when a hardship is inflated.
+
+**Model answer (illustrative; the story is invented and must be replaced with your own; 846 characters):**
+
+> Two years ago, [my mother / her grandmother] had a stroke and moved in with us. Our routines changed overnight. [Parent] reduced work hours, and we all had new jobs at home. [Name], then twelve, took over helping her brother with homework and sat with her grandmother after school. The first months were hard. [Name] was tired and her grades slipped in [subject]. We sat down as a family, said honestly what was difficult, and made a weekly plan so no one carried too much. She asked her teacher for extra help and brought the grade back up by the end of the term. What we learned is that hard periods are easier when you name the problem early, ask for help, and divide the work. Lawrenceville's pace will be new for her, but she has already seen that busy, difficult times can be managed, and that asking for help is a strength, not a weakness.
+
+### Checklist for the three answers
+
+- Each answer uses a different real story.
+- Every [bracket] is replaced, and every invented detail is replaced with a true one.
+- Question 1 covers all three parts: who she is, how the school helps her grow, and what she gives back.
+- Question 2 names one thing and says what the adults should do about it.
+- Question 3 shows what she did, not only what the parents did, and connects to the pace at Lawrenceville.
+- Each answer is under 1,000 characters, checked in the form itself.
 
 ## Editing checklist
 
@@ -216,17 +209,17 @@ If the form has separate questions, divide the model below into those parts. If 
 - Is there one honest challenge, with what she is doing about it?
 - Is the Lawrenceville connection specific and brief?
 - Does it agree with her essays and her interview? Readers compare them.
-- Is it within the length limit?
+- Is each answer under 1,000 characters, checked in the form?
 
 ## Timeline
 
 - **Now to early January:** brainstorm, then a first draft of each essay. Take a few days between drafts.
-- **By early January:** second drafts, a teacher's read for clarity, and a read-aloud check. Parents finish the parent statement.
+- **By early January:** second drafts, a teacher's read for clarity, and a read-aloud check. Parents finish the three parent answers and check the character counts in the form.
 - **By January 10:** final checks and upload, leaving time for problems before the January 15, 2027, deadline ([Application process](https://www.lawrenceville.org/admission/application-process)).
 
 ## Sources
 
-Search results as of December 2026. Content was rephrased for compliance with licensing restrictions. The student essays and the parent statement are original models written for this document; their stories are invented.
+Search results as of December 2026. Content was rephrased for compliance with licensing restrictions. The three parent statement prompts come from the 2026-27 application, as provided by the family. The student essays and the parent answers are original models written for this document; their stories are invented.
 
 - [Lawrenceville: Application process](https://www.lawrenceville.org/admission/application-process)
 - [Lawrenceville: Admission](https://www.lawrenceville.org/admission)
