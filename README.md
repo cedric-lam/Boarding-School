@@ -12,6 +12,8 @@ Detailed, sourced profiles of U.S. boarding schools for an international applica
 | Choate Rosemary Hall (CT): essays and parent statement | [drafts](profiles/choate-rosemary-hall/choate-essays-and-parent-statement.md) | [.docx](profiles/choate-rosemary-hall/choate-essays-and-parent-statement.docx) | [.html](profiles/choate-rosemary-hall/choate-essays-and-parent-statement.html) |
 | The Hotchkiss School (CT) | [profile](profiles/hotchkiss-school/hotchkiss-school-profile.md) | [.docx](profiles/hotchkiss-school/hotchkiss-school-profile.docx) | [.html](profiles/hotchkiss-school/hotchkiss-school-profile.html) |
 | The Hotchkiss School (CT): essays and parent statement | [drafts](profiles/hotchkiss-school/hotchkiss-essays-and-parent-statement.md) | [.docx](profiles/hotchkiss-school/hotchkiss-essays-and-parent-statement.docx) | [.html](profiles/hotchkiss-school/hotchkiss-essays-and-parent-statement.html) |
+| St. Paul's School (NH) | [profile](profiles/st-pauls-school/st-pauls-school-profile.md) | [.docx](profiles/st-pauls-school/st-pauls-school-profile.docx) | [.html](profiles/st-pauls-school/st-pauls-school-profile.html) |
+| St. Paul's School (NH): short answers and parent statement | [drafts](profiles/st-pauls-school/st-pauls-essays-and-parent-statement.md) | [.docx](profiles/st-pauls-school/st-pauls-essays-and-parent-statement.docx) | [.html](profiles/st-pauls-school/st-pauls-essays-and-parent-statement.html) |
 
 Figures from aggregators vary by source and year, so confirm them with each school.
 
