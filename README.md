@@ -14,6 +14,8 @@ Detailed, sourced profiles of U.S. boarding schools for an international applica
 | The Hotchkiss School (CT): essays and parent statement | [drafts](profiles/hotchkiss-school/hotchkiss-essays-and-parent-statement.md) | [.docx](profiles/hotchkiss-school/hotchkiss-essays-and-parent-statement.docx) | [.html](profiles/hotchkiss-school/hotchkiss-essays-and-parent-statement.html) |
 | St. Paul's School (NH) | [profile](profiles/st-pauls-school/st-pauls-school-profile.md) | [.docx](profiles/st-pauls-school/st-pauls-school-profile.docx) | [.html](profiles/st-pauls-school/st-pauls-school-profile.html) |
 | St. Paul's School (NH): short answers and parent statement | [drafts](profiles/st-pauls-school/st-pauls-essays-and-parent-statement.md) | [.docx](profiles/st-pauls-school/st-pauls-essays-and-parent-statement.docx) | [.html](profiles/st-pauls-school/st-pauls-essays-and-parent-statement.html) |
+| Phillips Academy Andover (MA) | [profile](profiles/phillips-academy-andover/phillips-academy-andover-profile.md) | [.docx](profiles/phillips-academy-andover/phillips-academy-andover-profile.docx) | [.html](profiles/phillips-academy-andover/phillips-academy-andover-profile.html) |
+| Phillips Academy Andover (MA): essay, video response, and parent statement | [drafts](profiles/phillips-academy-andover/andover-essays-and-parent-statement.md) | [.docx](profiles/phillips-academy-andover/andover-essays-and-parent-statement.docx) | [.html](profiles/phillips-academy-andover/andover-essays-and-parent-statement.html) |
 
 Figures from aggregators vary by source and year, so confirm them with each school.
 
