@@ -10,6 +10,8 @@ Detailed, sourced profiles of U.S. boarding schools for an international applica
 | The Lawrenceville School (NJ): essays and parent statement | [drafts](profiles/lawrenceville-school/lawrenceville-essays-and-parent-statement.md) | [.docx](profiles/lawrenceville-school/lawrenceville-essays-and-parent-statement.docx) | [.html](profiles/lawrenceville-school/lawrenceville-essays-and-parent-statement.html) |
 | Choate Rosemary Hall (CT) | [profile](profiles/choate-rosemary-hall/choate-rosemary-hall-profile.md) | [.docx](profiles/choate-rosemary-hall/choate-rosemary-hall-profile.docx) | [.html](profiles/choate-rosemary-hall/choate-rosemary-hall-profile.html) |
 | Choate Rosemary Hall (CT): essays and parent statement | [drafts](profiles/choate-rosemary-hall/choate-essays-and-parent-statement.md) | [.docx](profiles/choate-rosemary-hall/choate-essays-and-parent-statement.docx) | [.html](profiles/choate-rosemary-hall/choate-essays-and-parent-statement.html) |
+| The Hotchkiss School (CT) | [profile](profiles/hotchkiss-school/hotchkiss-school-profile.md) | [.docx](profiles/hotchkiss-school/hotchkiss-school-profile.docx) | [.html](profiles/hotchkiss-school/hotchkiss-school-profile.html) |
+| The Hotchkiss School (CT): essays and parent statement | [drafts](profiles/hotchkiss-school/hotchkiss-essays-and-parent-statement.md) | [.docx](profiles/hotchkiss-school/hotchkiss-essays-and-parent-statement.docx) | [.html](profiles/hotchkiss-school/hotchkiss-essays-and-parent-statement.html) |
 
 Figures from aggregators vary by source and year, so confirm them with each school.
 
