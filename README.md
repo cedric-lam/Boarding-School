@@ -4,9 +4,10 @@ Detailed, sourced profiles of U.S. boarding schools for an international applica
 
 ## Profiles
 
-| School | Markdown | Word | HTML (print to PDF) |
+| Document | Markdown | Word | HTML (print to PDF) |
 |---|---|---|---|
 | The Lawrenceville School (NJ) | [profile](profiles/lawrenceville-school/lawrenceville-school-profile.md) | [.docx](profiles/lawrenceville-school/lawrenceville-school-profile.docx) | [.html](profiles/lawrenceville-school/lawrenceville-school-profile.html) |
+| The Lawrenceville School (NJ): essays and parent statement | [drafts](profiles/lawrenceville-school/lawrenceville-essays-and-parent-statement.md) | [.docx](profiles/lawrenceville-school/lawrenceville-essays-and-parent-statement.docx) | [.html](profiles/lawrenceville-school/lawrenceville-essays-and-parent-statement.html) |
 
 Figures from aggregators vary by source and year, so confirm them with each school.
 
