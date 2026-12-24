@@ -20,6 +20,13 @@ Detailed, sourced profiles of U.S. boarding schools for an international applica
 | The Webb Schools (CA): short answers and parent statement | [drafts](profiles/webb-schools/webb-essays-and-parent-statement.md) | [.docx](profiles/webb-schools/webb-essays-and-parent-statement.docx) | [.html](profiles/webb-schools/webb-essays-and-parent-statement.html) |
 | Deerfield Academy (MA) | [profile](profiles/deerfield-academy/deerfield-academy-profile.md) | [.docx](profiles/deerfield-academy/deerfield-academy-profile.docx) | [.html](profiles/deerfield-academy/deerfield-academy-profile.html) |
 | Deerfield Academy (MA): essays and parent statement | [drafts](profiles/deerfield-academy/deerfield-essays-and-parent-statement.md) | [.docx](profiles/deerfield-academy/deerfield-essays-and-parent-statement.docx) | [.html](profiles/deerfield-academy/deerfield-essays-and-parent-statement.html) |
+| Milton Academy (MA) | [profile](profiles/milton-academy/milton-academy-profile.md) | [.docx](profiles/milton-academy/milton-academy-profile.docx) | [.html](profiles/milton-academy/milton-academy-profile.html) |
+| Middlesex School (MA) | [profile](profiles/middlesex-school/middlesex-school-profile.md) | [.docx](profiles/middlesex-school/middlesex-school-profile.docx) | [.html](profiles/middlesex-school/middlesex-school-profile.html) |
+| Concord Academy (MA) | [profile](profiles/concord-academy/concord-academy-profile.md) | [.docx](profiles/concord-academy/concord-academy-profile.docx) | [.html](profiles/concord-academy/concord-academy-profile.html) |
+| The Taft School (CT) | [profile](profiles/taft-school/taft-school-profile.md) | [.docx](profiles/taft-school/taft-school-profile.docx) | [.html](profiles/taft-school/taft-school-profile.html) |
+| The Loomis Chaffee School (CT) | [profile](profiles/loomis-chaffee-school/loomis-chaffee-school-profile.md) | [.docx](profiles/loomis-chaffee-school/loomis-chaffee-school-profile.docx) | [.html](profiles/loomis-chaffee-school/loomis-chaffee-school-profile.html) |
+| Blair Academy (NJ) | [profile](profiles/blair-academy/blair-academy-profile.md) | [.docx](profiles/blair-academy/blair-academy-profile.docx) | [.html](profiles/blair-academy/blair-academy-profile.html) |
+| SAO shared essays and parent statement (Milton, Middlesex, Concord Academy, Taft, Loomis Chaffee, Blair) | [drafts](profiles/sao-shared/sao-essays-and-parent-statement.md) | [.docx](profiles/sao-shared/sao-essays-and-parent-statement.docx) | [.html](profiles/sao-shared/sao-essays-and-parent-statement.html) |
 
 Figures from aggregators vary by source and year, so confirm them with each school.
 
