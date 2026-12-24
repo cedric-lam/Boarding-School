@@ -18,6 +18,8 @@ Detailed, sourced profiles of U.S. boarding schools for an international applica
 | Phillips Academy Andover (MA): essay, video response, and parent statement | [drafts](profiles/phillips-academy-andover/andover-essays-and-parent-statement.md) | [.docx](profiles/phillips-academy-andover/andover-essays-and-parent-statement.docx) | [.html](profiles/phillips-academy-andover/andover-essays-and-parent-statement.html) |
 | The Webb Schools (CA) | [profile](profiles/webb-schools/webb-schools-profile.md) | [.docx](profiles/webb-schools/webb-schools-profile.docx) | [.html](profiles/webb-schools/webb-schools-profile.html) |
 | The Webb Schools (CA): short answers and parent statement | [drafts](profiles/webb-schools/webb-essays-and-parent-statement.md) | [.docx](profiles/webb-schools/webb-essays-and-parent-statement.docx) | [.html](profiles/webb-schools/webb-essays-and-parent-statement.html) |
+| Deerfield Academy (MA) | [profile](profiles/deerfield-academy/deerfield-academy-profile.md) | [.docx](profiles/deerfield-academy/deerfield-academy-profile.docx) | [.html](profiles/deerfield-academy/deerfield-academy-profile.html) |
+| Deerfield Academy (MA): essays and parent statement | [drafts](profiles/deerfield-academy/deerfield-essays-and-parent-statement.md) | [.docx](profiles/deerfield-academy/deerfield-essays-and-parent-statement.docx) | [.html](profiles/deerfield-academy/deerfield-essays-and-parent-statement.html) |
 
 Figures from aggregators vary by source and year, so confirm them with each school.
 
