@@ -27,6 +27,11 @@ Detailed, sourced profiles of U.S. boarding schools for an international applica
 | The Loomis Chaffee School (CT) | [profile](profiles/loomis-chaffee-school/loomis-chaffee-school-profile.md) | [.docx](profiles/loomis-chaffee-school/loomis-chaffee-school-profile.docx) | [.html](profiles/loomis-chaffee-school/loomis-chaffee-school-profile.html) |
 | Blair Academy (NJ) | [profile](profiles/blair-academy/blair-academy-profile.md) | [.docx](profiles/blair-academy/blair-academy-profile.docx) | [.html](profiles/blair-academy/blair-academy-profile.html) |
 | SAO shared essays and parent statement (Milton, Middlesex, Concord Academy, Taft, Loomis Chaffee, Blair) | [drafts](profiles/sao-shared/sao-essays-and-parent-statement.md) | [.docx](profiles/sao-shared/sao-essays-and-parent-statement.docx) | [.html](profiles/sao-shared/sao-essays-and-parent-statement.html) |
+| Phillips Exeter Academy (NH) | [profile](profiles/phillips-exeter-academy/phillips-exeter-academy-profile.md) | [.docx](profiles/phillips-exeter-academy/phillips-exeter-academy-profile.docx) | [.html](profiles/phillips-exeter-academy/phillips-exeter-academy-profile.html) |
+| Groton School (MA) | [profile](profiles/groton-school/groton-school-profile.md) | [.docx](profiles/groton-school/groton-school-profile.docx) | [.html](profiles/groton-school/groton-school-profile.html) |
+| Cate School (CA) | [profile](profiles/cate-school/cate-school-profile.md) | [.docx](profiles/cate-school/cate-school-profile.docx) | [.html](profiles/cate-school/cate-school-profile.html) |
+| Episcopal High School (VA) | [profile](profiles/episcopal-high-school/episcopal-high-school-profile.md) | [.docx](profiles/episcopal-high-school/episcopal-high-school-profile.docx) | [.html](profiles/episcopal-high-school/episcopal-high-school-profile.html) |
+| Northfield Mount Hermon (MA) | [profile](profiles/northfield-mount-hermon/northfield-mount-hermon-profile.md) | [.docx](profiles/northfield-mount-hermon/northfield-mount-hermon-profile.docx) | [.html](profiles/northfield-mount-hermon/northfield-mount-hermon-profile.html) |
 
 Figures from aggregators vary by source and year, so confirm them with each school.
 
